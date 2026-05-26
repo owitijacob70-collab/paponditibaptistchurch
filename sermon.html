@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sermons & Weekly Bulletins - Parklands Baptised Church Pap Onditi</title>
+    <style>
+        /* ADVANCED EDITORIAL ARCHITECTURE STYLE - 100% OFFLINE COMPATIBLE */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        :root {
+            --pitch-black: #050811;
+            --sanctuary-blue: #1e3a8a;
+            --royal-navy: #0f172a;
+            --warm-amber: #d97706;
+            --bone-cream: #faf9f5;
+            --slate-text: #334155;
+            --muted-gray: #64748b;
+            --pure-white: #ffffff;
+            --whatsapp-green: #25d366;
+            --premium-transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        body {
+            background-color: var(--bone-cream);
+            color: var(--royal-navy);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        /* FLOATING WHATSAPP ACTION */
+        .whatsapp-quick-reach {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: var(--whatsapp-green);
+            color: var(--pure-white);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 24px;
+            font-weight: 800;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border: 2px solid var(--pitch-black);
+            box-shadow: 4px 4px 0px var(--pitch-black);
+            z-index: 1500;
+            transition: var(--premium-transition);
+        }
+
+        .whatsapp-quick-reach:hover {
+            transform: translateY(-3px);
+            box-shadow: 7px 7px 0px var(--pitch-black);
+            background-color: var(--pure-white);
+            color: var(--whatsapp-green);
+        }
+
+        .whatsapp-quick-reach svg { width: 20px; height: 20px; fill: currentColor; }
+
+        /* FLOATING TOP NAVIGATION */
+        header.premium-top-nav {
+            background-color: rgba(250, 249, 245, 0.96);
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid var(--pitch-black);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 20px 0;
+        }
+
+        .nav-inner-engine {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand-signature h1 {
+            font-size: 1.4rem;
+            font-weight: 900;
+            line-height: 1.1;
+            text-transform: uppercase;
+            letter-spacing: -0.5px;
+            color: var(--sanctuary-blue);
+        }
+
+        .brand-signature span {
+            display: block;
+            font-size: 0.75rem;
+            color: var(--warm-amber);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-weight: 800;
+            margin-top: 3px;
+        }
+
+        .menu-routing-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .menu-routing-links a {
+            text-decoration: none;
+            color: var(--royal-navy);
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            transition: var(--premium-transition);
+            position: relative;
+            padding: 5px 0;
+        }
+
+        .menu-routing-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background-color: var(--warm-amber);
+            transition: var(--premium-transition);
+            transform: translateX(-50%);
+        }
+
+        .menu-routing-links a:hover { color: var(--warm-amber); }
+        .menu-routing-links a:hover::after { width: 100%; }
+        .menu-routing-links a.active-link { color: var(--sanctuary-blue); }
+        .menu-routing-links a.active-link::after { width: 100%; background-color: var(--sanctuary-blue); }
+
+        .menu-routing-links a.give-accent-link {
+            color: var(--pure-white);
+            background-color: var(--warm-amber);
+            border: 2px solid var(--pitch-black);
+            box-shadow: 3px 3px 0px var(--pitch-black);
+            padding: 5px 15px;
+        }
+        .menu-routing-links a.give-accent-link::after { display: none; }
+
+        /* EDITORIAL PAGE HEADER REGISTER */
+        section.editorial-page-title {
+            padding: 40px 0 25px 0;
+        }
+
+        .page-title-dashboard {
+            display: grid;
+            grid-template-columns: 1.3fr 0.7fr;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .title-narrative .context-badge {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--warm-amber);
+            font-weight: 800;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .title-editorial-container {
+            background-color: var(--pure-white);
+            border: 2px solid var(--pitch-black);
+            border-left: 6px solid var(--pitch-black);
+            padding: 20px 30px;
+            box-shadow: 6px 6px 0px var(--warm-amber);
+        }
+
+        .title-editorial-container h2 {
+            font-size: 2.2rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            color: var(--royal-navy);
+            letter-spacing: -0.5px;
+        }
+
+        .title-editorial-container h2 span { color: var(--sanctuary-blue); }
+
+        .title-philosophy-accent {
+            background-color: var(--sanctuary-blue);
+            color: var(--pure-white);
+            padding: 20px 25px;
+            display: flex;
+            flex-direction: column;
+            border: 2px solid var(--pitch-black);
+            box-shadow: 5px 5px 0px var(--pitch-black);
+        }
+
+        .title-philosophy-accent span {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #93c5fd;
+            font-weight: 800;
+        }
+
+        .title-philosophy-accent h4 {
+            font-size: 1.1rem;
+            font-style: italic;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        /* 1. LATEST WEEKLY BULLETIN EDITORIAL BREAKOUT */
+        section.featured-bulletin-row {
+            padding: 40px 0;
+        }
+
+        .bulletin-billboard-box {
+            background-color: var(--pure-white);
+            border: 2px solid var(--pitch-black);
+            box-shadow: 8px 8px 0px var(--pitch-black);
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            transition: var(--premium-transition);
+        }
+
+        .bulletin-billboard-box:hover {
+            transform: translate(-4px, -4px);
+            box-shadow: 12px 12px 0px var(--pitch-black);
+        }
+
+        .bulletin-text-side {
+            padding: 40px;
+            border-right: 2px solid var(--pitch-black);
+        }
+
+        .bulletin-meta-badge {
+            background-color: var(--warm-amber);
+            color: var(--pure-white);
+            font-size: 0.7rem;
+            font-weight: 900;
+            padding: 4px 10px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        .bulletin-text-side h3 {
+            font-size: 1.8rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: -0.5px;
+            margin-bottom: 15px;
+            color: var(--sanctuary-blue);
+        }
+
+        .bulletin-text-side p {
+            color: var(--slate-text);
+            margin-bottom: 20px;
+            font-size: 1rem;
+        }
+
+        .order-of-service-preview {
+            background-color: var(--bone-cream);
+            border-left: 4px solid var(--sanctuary-blue);
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+
+        .order-of-service-preview h5 {
+            text-transform: uppercase;
+            font-weight: 800;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            color: var(--pitch-black);
+        }
+
+        .order-of-service-preview ol {
+            padding-left: 20px;
+            font-size: 0.9rem;
+            color: var(--slate-text);
+        }
+
+        .order-of-service-preview ol li { margin-bottom: 5px; }
+
+        .action-button-group {
+            display: flex;
+            gap: 15px;
+        }
+
+        .primary-editorial-btn {
+            background-color: var(--pitch-black);
+            color: var(--pure-white);
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 12px 24px;
+            border: 2px solid var(--pitch-black);
+            transition: var(--premium-transition);
+            display: inline-block;
+        }
+
+        .primary-editorial-btn:hover {
+            background-color: var(--pure-white);
+            color: var(--pitch-black);
+        }
+
+        .secondary-editorial-btn {
+            background-color: transparent;
+            color: var(--pitch-black);
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 12px 24px;
+            border: 2px solid var(--pitch-black);
+            transition: var(--premium-transition);
+            display: inline-block;
+        }
+
+        .secondary-editorial-btn:hover {
+            background-color: rgba(5,8,17,0.04);
+        }
+
+        .bulletin-sidebar-side {
+            background-color: var(--sanctuary-blue);
+            color: var(--pure-white);
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .bulletin-sidebar-side h4 {
+            font-size: 1.3rem;
+            text-transform: uppercase;
+            font-weight: 900;
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--warm-amber);
+            padding-bottom: 8px;
+        }
+
+        .announcement-ticker-item {
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+
+        .announcement-ticker-item strong { color: var(--warm-amber); display: block; font-size: 0.8rem; text-transform: uppercase; }
+
+        /* 2. SERMON ARCHIVE RESOURCE MATRIX GRID */
+        section.sermon-archive-matrix {
+            padding: 60px 0;
+        }
+
+        .section-headline-bar {
+            border-left: 5px solid var(--warm-amber);
+            padding-left: 15px;
+            margin-bottom: 35px;
+        }
+
+        .section-headline-bar h3 { font-size: 1.6rem; text-transform: uppercase; font-weight: 900; }
+        .section-headline-bar p { color: var(--muted-gray); font-size: 0.95rem; }
+
+        .sermon-magazine-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .sermon-resource-card {
+            background-color: var(--pure-white);
+            border: 2px solid var(--pitch-black);
+            box-shadow: 6px 6px 0px var(--pitch-black);
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: var(--premium-transition);
+        }
+
+        .sermon-resource-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 10px 10px 0px var(--sanctuary-blue);
+        }
+
+        .sermon-card-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--warm-amber);
+            margin-bottom: 15px;
+        }
+
+        .sermon-scripture-tag {
+            background-color: rgba(30, 58, 138, 0.08);
+            color: var(--sanctuary-blue);
+            padding: 2px 8px;
+            font-weight: 700;
+        }
+
+        .sermon-resource-card h4 {
+            font-size: 1.3rem;
+            font-weight: 900;
+            color: var(--royal-navy);
+            margin-bottom: 10px;
+            line-height: 1.2;
+            text-transform: uppercase;
+        }
+
+        .sermon-preacher-name {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--slate-text);
+            margin-bottom: 15px;
+        }
+
+        .sermon-excerpt-text {
+            font-size: 0.92rem;
+            color: var(--muted-gray);
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .sermon-action-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-top: 1px solid rgba(5,8,17,0.08);
+            padding-top: 15px;
+            margin-top: auto;
+        }
+
+        .sermon-download-link {
+            font-size: 0.75rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            color: var(--pure-white);
+            background-color: var(--pitch-black);
+            padding: 8px 16px;
+            text-decoration: none;
+            transition: var(--premium-transition);
+        }
+
+        .sermon-download-link:hover {
+            background-color: var(--sanctuary-blue);
+        }
+
+        .sermon-read-link {
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--pitch-black);
+            text-decoration: none;
+            transition: var(--premium-transition);
+        }
+
+        .sermon-read-link:hover { color: var(--warm-amber); }
+
+        /* MAGAZINE STRUCTURAL FOOTER REGISTER */
+        footer.magazine-structural-footer {
+            background-color: var(--pitch-black);
+            color: #94a3b8;
+            padding: 70px 0 35px 0;
+            border-top: 4px solid var(--warm-amber);
+            margin-top: 40px;
+        }
+
+        .footer-columns-wrapper {
+            display: grid;
+            grid-template-columns: 1.2fr 0.9fr 0.9fr;
+            gap: 60px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            padding-bottom: 40px;
+            margin-bottom: 35px;
+        }
+
+        .footer-profile-panel h2 {
+            font-size: 1.6rem;
+            font-weight: 900;
+            color: var(--pure-white);
+            text-transform: uppercase;
+            line-height: 1.1;
+            margin-bottom: 10px;
+        }
+
+        .footer-profile-panel p { font-size: 0.95rem; line-height: 1.6; color: #cbd5e1; }
+
+        .footer-navigation-column h4 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--warm-amber);
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .footer-navigation-column ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+        .footer-navigation-column ul li a { color: #cbd5e1; text-decoration: none; font-weight: 600; font-size: 0.95rem; transition: color 0.2s ease; }
+        .footer-navigation-column ul li a:hover { color: var(--warm-amber); }
+
+        .footer-verse-panel {
+            background-color: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 25px;
+            text-align: center;
+        }
+
+        .footer-verse-panel h3 { color: var(--warm-amber); font-style: italic; font-size: 1.25rem; }
+
+        .footer-closure-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #475569;
+        }
+
+        /* RESPONSIVE ENGINE RULES */
+        @media (max-width: 1024px) {
+            header.premium-top-nav { padding: 15px 0; }
+            .nav-inner-engine { flex-direction: column; gap: 15px; }
+            .menu-routing-links { gap: 15px 20px; flex-wrap: wrap; justify-content: center; }
+            
+            .page-title-dashboard { grid-template-columns: 1fr; gap: 20px; }
+            .bulletin-billboard-box { grid-template-columns: 1fr; }
+            .bulletin-text-side { border-right: none; border-bottom: 2px solid var(--pitch-black); padding: 30px 20px; }
+            .bulletin-sidebar-side { padding: 30px 20px; }
+            
+            .sermon-magazine-grid { grid-template-columns: 1fr; gap: 25px; }
+            .footer-columns-wrapper { grid-template-columns: 1fr; gap: 35px; }
+            .footer-closure-bar { flex-direction: column; gap: 15px; text-align: center; }
+        }
+/* ADD THIS TO YOUR STYLE SECTION */
+.sermon-video-wrapper {
+    width: 100%;
+    margin: 15px 0;
+    border: 2px solid var(--pitch-black);
+}
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/254700000000" target="_blank" class="whatsapp-quick-reach" title="Contact Church Secretariat">
+        <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.457L0 24zm6.59-4.846c1.6.95 3.488 1.451 5.42 1.453 5.432 0 9.85-4.416 9.853-9.848.002-2.63-1.023-5.101-2.884-6.963C17.158 1.936 14.68 .91 12.01.91c-5.436 0-9.853 4.418-9.855 9.852-.001 1.925.501 3.806 1.454 5.412L2.651 22.012l6.02-1.579zM17.483 14.4c-.3-.15-1.774-.875-2.05-.975-.274-.1-.474-.15-.674.15-.2.3-.775.975-.95 1.175-.175.2-.35.225-.65.075-.3-.15-1.265-.467-2.41-1.488-.89-.793-1.773-1.665-2.075-.175-.3-.019-.463.13-.612.135-.135.3-.35.45-.525.15-.175.2-.3.3-.5.1-.2.05-.375-.025-.525-.075-.15-.674-1.625-.925-2.225-.244-.589-.493-.51-.674-.519-.175-.008-.375-.01-.575-.01-.2 0-.525.075-.8 3.75 3.2 3.51 5.05 3.017 5.625 3.6 1.575-1.475 3.175-1.75 3.675-2.1.5-.35 1.1-.475 1.25.375.15.85.625 2.5.7 2.65.075.15.075.25-.025.4z"/></svg>
+        <span>Sermon Support</span>
+    </a>
+
+    <header class="premium-top-nav">
+        <div class="container nav-inner-engine">
+            <div class="brand-signature">
+                <h1>Parklands Baptised Church</h1>
+                <span>Pap Onditi</span>
+            </div>
+            <nav class="menu-routing-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+             
+                <a href="outreach.html">Our Outreach</a>
+                <a href="connect.html">Connect</a>
+   <a href="sermon.html" class="active-link">Sermons</a>
+<a href="gallery.html">Gallery</a>
+                <a href="giving.html" class="give-accent-link">Give</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="editorial-page-title">
+        <div class="container">
+            <div class="page-title-dashboard">
+                <div class="title-narrative">
+                    <span class="context-badge">Media Library</span>
+                    <div class="title-editorial-container">
+                        <h2>Sermons & <span>Bulletins</span></h2>
+                    </div>
+                </div>
+                <div class="title-philosophy-accent">
+                    <span>Spiritual Growth</span>
+                    <h4>"Faith comes by hearing, and hearing by the Word"</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container featured-bulletin-row">
+        <div class="section-headline-bar">
+            <h3>This Week's Bulletin</h3>
+            <p>Order of service, announcements, and weekly focus blueprints</p>
+        </div>
+
+        <div class="bulletin-billboard-box">
+            <div class="bulletin-text-side">
+                <span class="bulletin-meta-badge">Sunday Assembly Focus</span>
+                <h3>Walking Worthy of the High Calling</h3>
+                <p>Join us this Sunday as we explore our structural identity in Christ and how we can practically serve the community of Pap Onditi and the wider Nyakach Sub-County through local actions.</p>
+                
+                <div class="order-of-service-preview">
+                    <h5>Order of Service Outline</h5>
+                    <ol>
+                        <li>Praise & Deep Adoration Session</li>
+                        <li>Intercessory Prayer & Welcome Blueprint</li>
+                        <li>Scripture Reading & Main Exposition</li>
+                        <li>Offertory & Tithe Stewardship Assembly</li>
+                        <li>Benediction & Community Commissioning</li>
+                    </ol>
+                </div>
+
+                <div class="action-button-group">
+
+                        <a href="files/bulletin_may_2026.pdf" download class="primary-editorial-btn">Download PDF Bulletin</a>
+                    <a href="giving.html" class="secondary-editorial-btn">Prepare Offering</a>
+                </div>
+            </div>
+
+            <div class="bulletin-sidebar-side">
+                <h4>Weekly Alarms</h4>
+                
+                <div class="announcement-ticker-item">
+                    <strong>Mid-Week Prayers</strong>
+                    Wednesday Home fellowship clusters meet at exactly 4:00 PM across local outposts.
+                </div>
+
+                <div class="announcement-ticker-item">
+                    <strong>Youth Mentorship Drive</strong>
+                    Registration is open for the upcoming technical digital workspace literacy training.
+                </div>
+
+                <div class="announcement-ticker-item">
+                    <strong>Outreach Preparations</strong>
+                    The compassionate ministry team is pooling non-perishable resources for the community support matrix.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container sermon-archive-matrix">
+        <div class="section-headline-bar">
+            <h3>Sermon Transcripts & Audio Archives</h3>
+            <p>Review past thematic frameworks, sermon notes, and complete teaching records</p>
+        </div>
+
+        <div class="sermon-magazine-grid">
+            
+            <div class="sermon-resource-card">
+                <div>
+                    <div class="sermon-card-meta">
+                        <span>May 17, 2026</span>
+                        <span class="sermon-scripture-tag">Luke 6:38</span>
+                    </div>
+                    <h4>The Blueprint of Radical Generosity</h4>
+                    <p class="sermon-preacher-name">By Pastor in Charge</p>
+                    <p class="sermon-excerpt-text">An in-depth scriptural exposition detailing how systematic stewardship unlocks institutional capacity and expands local outreach operations inside our surrounding community grids.</p>
+                </div>
+                <div class="sermon-action-row">
+     <a href="files/notes_may_17.pdf" download class="sermon-read-link">Read Notes</a>            
+
+                   <a href="files/audio_may_17.mp3" download class="sermon-download-link">Download Audio</a>
+                </div>
+            </div>
+
+            <div class="sermon-resource-card">
+                <div>
+                    <div class="sermon-card-meta">
+                        <span>May 10, 2026</span>
+                        <span class="sermon-scripture-tag">Ephesians 4:1-6</span>
+                    </div>
+                    <h4>Preserving the Unity of the Spirit</h4>
+                    <p class="sermon-preacher-name">By Guest Speaker</p>
+                    <p class="sermon-excerpt-text">Exploring the mandatory framework of church fellowship unity. Understanding how diverse vocational talents work cohesively to advance the local congregation's structural mandate.</p>
+                </div>
+                <div class="sermon-action-row">
+                    <a href="#" class="sermon-read-link">Read Notes</a>
+                    <a href="#" class="sermon-download-link">Download Audio</a>
+                </div>
+            </div>
+
+            <div class="sermon-resource-card">
+    <div>
+        <div class="sermon-card-meta">
+            <span>May 17, 2026</span>
+            <span class="sermon-scripture-tag">Luke 6:38</span>
+        </div>
+        <h4>The Blueprint of Radical Generosity</h4>
+        <p class="sermon-preacher-name">By Pastor in Charge</p>
+        
+        <div class="sermon-video-wrapper">
+            <iframe width="100%" height="200" src="https://www.youtube.com/embed/YOUR_VIDEO_ID_HERE" frameborder="0" allowfullscreen></iframe>
+        </div>
+        
+        <p class="sermon-excerpt-text">An in-depth scriptural exposition detailing how systematic stewardship unlocks institutional capacity...</p>
+    </div>
+    
+    <div class="sermon-action-row">
+        <a href="files/notes_may_17.pdf" download class="sermon-read-link">Read Notes</a>
+        <a href="files/audio_may_17.mp3" download class="sermon-download-link">Download Audio</a>
+    </div>
+</div>
+
+        </div>
+    </section>
+
+    <footer class="magazine-structural-footer">
+        <div class="container">
+            <div class="footer-columns-wrapper">
+                
+                <div class="footer-profile-panel">
+                    <h2>Parklands Baptised Church</h2>
+                    <p style="color: #cbd5e1; margin-top: 8px; font-weight: 500;">Pap Onditi</p>
+                    <p style="margin-top: 15px; font-size: 0.9rem; color: #94a3b8;">A community dedicated to demonstrating Christ's love through practical outreach, mentorship, and transformative community services.</p>
+                </div>
+
+                <div class="footer-navigation-column">
+                    <h4>Explore Directories</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                       
+                        <li><a href="outreach.html">Our Outreach Programs</a></li>
+                         <li><a href="sermons.html">Sermons Library</a></li>
+<li><a href="connect.html">Connect With Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-navigation-column">
+                    <h4>Foundational Anchor</h4>
+                    <div class="footer-verse-panel">
+                        <h3>"God is love"</h3>
+                        <p style="font-size: 0.8rem; color: #64748b; text-transform: uppercase; letter-spacing: 1px; margin-top: 5px; font-weight: 700;">— 1 John 4:8</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-closure-bar">
+                <span>Faith // Compassion // Action</span>
+                <div>© 2026 Parklands Baptised Church. All Rights Reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

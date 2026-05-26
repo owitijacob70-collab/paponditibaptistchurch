@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect With Us - Parklands Baptised Church Pap Onditi</title>
+    <style>
+        /* ADVANCED EDITORIAL ARCHITECTURE STYLE - 100% OFFLINE COMPATIBLE */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        :root {
+            --pitch-black: #050811;
+            --sanctuary-blue: #1e3a8a;
+            --royal-navy: #0f172a;
+            --warm-amber: #d97706;
+            --bone-cream: #faf9f5;
+            --slate-text: #334155;
+            --muted-gray: #64748b;
+            --pure-white: #ffffff;
+            --whatsapp-green: #25d366;
+        }
+
+        body {
+            background-color: var(--bone-cream);
+            color: var(--royal-navy);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        /* FLOATING WHATSAPP QUICK-REACH TRIGGER */
+        .whatsapp-quick-reach {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: var(--whatsapp-green);
+            color: var(--pure-white);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 22px;
+            font-weight: 800;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border: 2px solid var(--pitch-black);
+            box-shadow: 4px 4px 0px var(--pitch-black);
+            z-index: 2000;
+            transition: all 0.2s ease;
+        }
+
+        .whatsapp-quick-reach:hover {
+            transform: translateY(-2px);
+            box-shadow: 6px 6px 0px var(--pitch-black);
+            background-color: var(--pure-white);
+            color: var(--whatsapp-green);
+        }
+
+        .whatsapp-quick-reach svg {
+            width: 20px;
+            height: 20px;
+            fill: currentColor;
+        }
+
+        /* 1. FLOATING TOP NAVIGATION (UNIFIED DESIGN) */
+        header.premium-top-nav {
+            background-color: rgba(250, 249, 245, 0.96);
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid var(--pitch-black);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 20px 0;
+        }
+
+        .nav-inner-engine {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand-signature h1 {
+            font-size: 1.4rem;
+            font-weight: 900;
+            line-height: 1.1;
+            text-transform: uppercase;
+            letter-spacing: -0.5px;
+            color: var(--sanctuary-blue);
+        }
+
+        .brand-signature span {
+            display: block;
+            font-size: 0.75rem;
+            color: var(--warm-amber);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-weight: 800;
+            margin-top: 3px;
+        }
+
+        .menu-routing-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .menu-routing-links a {
+            text-decoration: none;
+            color: var(--royal-navy);
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            transition: all 0.2s ease;
+            position: relative;
+            padding: 5px 0;
+        }
+
+        .menu-routing-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--warm-amber);
+            transition: width 0.3s ease;
+        }
+
+        .menu-routing-links a:hover {
+            color: var(--warm-amber);
+        }
+
+        .menu-routing-links a:hover::after {
+            width: 100%;
+        }
+
+        .menu-routing-links a.active-link {
+            color: var(--sanctuary-blue);
+        }
+
+        .menu-routing-links a.active-link::after {
+            width: 100%;
+            background-color: var(--sanctuary-blue);
+        }
+
+        .menu-routing-links a.give-accent-link {
+            color: var(--warm-amber);
+            border: 2px solid var(--warm-amber);
+            padding: 5px 15px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .menu-routing-links a.give-accent-link:hover {
+            background-color: var(--warm-amber);
+            color: var(--pure-white);
+        }
+        
+        .menu-routing-links a.give-accent-link::after {
+            display: none;
+        }
+
+        /* 2. COMPACT EDITORIAL PAGE HEADER SECTION */
+        section.editorial-page-title {
+            padding: 40px 0 25px 0;
+            background-color: var(--bone-cream);
+        }
+
+        .page-title-dashboard {
+            display: grid;
+            grid-template-columns: 1.3fr 0.7fr;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .title-narrative .context-badge {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--warm-amber);
+            font-weight: 800;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .title-editorial-container {
+            background-color: var(--pure-white);
+            border: 2px solid var(--pitch-black);
+            border-left: 6px solid var(--pitch-black);
+            padding: 20px 30px;
+            box-shadow: 6px 6px 0px var(--warm-amber);
+        }
+
+        .title-editorial-container h2 {
+            font-size: 2.2rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            color: var(--royal-navy);
+            letter-spacing: -0.5px;
+        }
+
+        .title-editorial-container h2 span {
+            color: var(--sanctuary-blue);
+        }
+
+        .title-philosophy-accent {
+            background-color: var(--sanctuary-blue);
+            color: var(--pure-white);
+            padding: 20px 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            border: 2px solid var(--pitch-black);
+            box-shadow: 5px 5px 0px var(--pitch-black);
+        }
+
+        .title-philosophy-accent span {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #93c5fd;
+            font-weight: 800;
+        }
+
+        .title-philosophy-accent h4 {
+            font-size: 1.1rem;
+            font-style: italic;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        /* 3. FULL-WIDTH CINEMATIC VISUAL SPLIT */
+        .inner-page-media-canvas {
+            width: 100vw;
+            position: relative;
+            left: 50%;
+            right: 50%;
+            margin-left: -50vw;
+            margin-right: -50vw;
+            height: 320px;
+            border-top: 2px solid var(--pitch-black);
+            border-bottom: 2px solid var(--pitch-black);
+            background-color: var(--pitch-black);
+            overflow: hidden;
+        }
+
+        .inner-page-media-canvas img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.85;
+        }
+
+        /* 4. DUAL COLUMN CONNECT CORE LAYOUT */
+        section.connect-split-matrix {
+            padding: 60px 0;
+            background-color: var(--bone-cream);
+        }
+
+        .connect-editorial-layout {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        /* Information Column Layout */
+        .connect-directory-panel {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .directory-card-box {
+            background-color: var(--pure-white);
+            border: 2px solid var(--pitch-black);
+            padding: 30px;
+            box-shadow: 6px 6px 0px var(--pitch-black);
+        }
+
+        .directory-card-box h3 {
+            font-size: 1.3rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--sanctuary-blue);
+            margin-bottom: 15px;
+            border-bottom: 2px solid rgba(5, 8, 17, 0.08);
+            padding-bottom: 8px;
+        }
+
+        .directory-card-box p {
+            font-size: 0.98rem;
+            color: var(--slate-text);
+            margin-bottom: 12px;
+        }
+
+        .directory-card-box p strong {
+            color: var(--pitch-black);
+        }
+
+        .directory-card-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Premium Forms Layout Engine */
+        .connect-interactive-form {
+            background-color: var(--pure-white);
+            border: 2px solid var(--pitch-black);
+            padding: 40px;
+            box-shadow: 8px 8px 0px var(--warm-amber);
+        }
+
+        .connect-interactive-form h3 {
+            font-size: 1.6rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            color: var(--pitch-black);
+            margin-bottom: 5px;
+            letter-spacing: -0.5px;
+        }
+
+        .connect-interactive-form p.form-subtitle {
+            font-size: 0.95rem;
+            color: var(--muted-gray);
+            margin-bottom: 25px;
+        }
+
+        .form-structural-group {
+            margin-bottom: 20px;
+        }
+
+        .form-structural-group label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--royal-navy);
+            margin-bottom: 6px;
+        }
+
+        .form-structural-group input[type="text"],
+        .form-structural-group input[type="email"],
+        .form-structural-group select,
+        .form-structural-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            font-size: 0.95rem;
+            color: var(--royal-navy);
+            background-color: var(--bone-cream);
+            border: 2px solid var(--pitch-black);
+            border-radius: 0; /* Pure flat architectural style */
+            outline: none;
+            transition: border-color 0.2s ease, background-color 0.2s ease;
+        }
+
+        .form-structural-group input:focus,
+        .form-structural-group select:focus,
+        .form-structural-group textarea:focus {
+            border-color: var(--warm-amber);
+            background-color: var(--pure-white);
+        }
+
+        .form-structural-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-engine-trigger {
+            width: 100%;
+            background-color: var(--pitch-black);
+            color: var(--pure-white);
+            border: 2px solid var(--pitch-black);
+            padding: 15px;
+            font-size: 0.95rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            margin-top: 10px;
+        }
+
+        .submit-engine-trigger:hover {
+            background-color: var(--warm-amber);
+            border-color: var(--warm-amber);
+            color: var(--pure-white);
+        }
+
+        /* 5. MAGAZINE FOOTER UNIFIED ARCHITECTURE */
+        footer.magazine-structural-footer {
+            background-color: var(--pitch-black);
+            color: #94a3b8;
+            padding: 70px 0 35px 0;
+            border-top: 4px solid var(--warm-amber);
+        }
+
+        .footer-columns-wrapper {
+            display: grid;
+            grid-template-columns: 1.2fr 0.9fr 0.9fr;
+            gap: 60px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            padding-bottom: 40px;
+            margin-bottom: 35px;
+        }
+
+        .footer-profile-panel h2 {
+            font-size: 1.6rem;
+            font-weight: 900;
+            color: var(--pure-white);
+            text-transform: uppercase;
+            letter-spacing: -0.5px;
+            line-height: 1.1;
+            margin-bottom: 10px;
+        }
+
+        .footer-profile-panel p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #cbd5e1;
+        }
+
+        .footer-navigation-column h4 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--warm-amber);
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .footer-navigation-column ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .footer-navigation-column ul li a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: color 0.2s ease;
+        }
+
+        .footer-navigation-column ul li a:hover { color: var(--warm-amber); }
+
+        .social-media-matrix-box {
+            margin-top: 25px;
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .social-vector-pill {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 42px;
+            height: 42px;
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--pure-white);
+            border-radius: 4px;
+            transition: transform 0.2s ease, background-color 0.2s ease;
+            text-decoration: none;
+        }
+
+        .social-vector-pill:hover {
+            transform: translateY(-3px);
+            background-color: var(--warm-amber);
+            color: var(--pitch-black);
+        }
+
+        .social-vector-pill svg {
+            width: 20px;
+            height: 20px;
+            fill: currentColor;
+        }
+
+        .footer-verse-panel {
+            background-color: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 25px;
+            border-radius: 4px;
+            text-align: center;
+        }
+
+        .footer-verse-panel h3 {
+            color: var(--warm-amber);
+            font-style: italic;
+            font-size: 1.25rem;
+            font-weight: 700;
+        }
+
+        .footer-closure-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #475569;
+        }
+
+        .footer-closure-bar span {
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* MOBILE RESPONSIVE ENGINE RULES */
+        @media (max-width: 1024px) {
+            header.premium-top-nav { padding: 15px 0; }
+
+            .nav-inner-engine {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+
+            .menu-routing-links {
+                gap: 15px 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .whatsapp-quick-reach {
+                bottom: 20px;
+                right: 20px;
+                padding: 10px 16px;
+                font-size: 0.8rem;
+            }
+
+            section.editorial-page-title { padding: 20px 0 20px 0; }
+            .page-title-dashboard { grid-template-columns: 1fr; gap: 20px; }
+            .title-editorial-container { padding: 20px; }
+            .title-editorial-container h2 { font-size: 1.7rem; }
+            .inner-page-media-canvas { height: 220px; }
+            
+            .connect-editorial-layout {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .connect-interactive-form {
+                padding: 30px 20px;
+            }
+
+            .footer-columns-wrapper { grid-template-columns: 1fr; gap: 35px; }
+            .footer-closure-bar { flex-direction: column; gap: 15px; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/254700000000" target="_blank" class="whatsapp-quick-reach" title="Quick Connection Via WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.457L0 24zm6.59-4.846c1.6.95 3.488 1.451 5.42 1.453 5.432 0 9.85-4.416 9.853-9.848.002-2.63-1.023-5.101-2.884-6.963C17.158 1.936 14.68 .91 12.01.91c-5.436 0-9.853 4.418-9.855 9.852-.001 1.925.501 3.806 1.454 5.412L2.651 22.012l6.02-1.579zM17.483 14.4c-.3-.15-1.774-.875-2.05-.975-.274-.1-.474-.15-.674.15-.2.3-.775.975-.95 1.175-.175.2-.35.225-.65.075-.3-.15-1.265-.467-2.41-1.488-.89-.793-1.773-1.665-2.075-.175-.3-.019-.463.13-.612.135-.135.3-.35.45-.525.15-.175.2-.3.3-.5.1-.2.05-.375-.025-.525-.075-.15-.674-1.625-.925-2.225-.244-.589-.493-.51-.674-.519-.175-.008-.375-.01-.575-.01-.2 0-.525.075-.8 3.75 3.2 3.51 5.05 3.017 5.625 3.6 1.575-1.475 3.175-1.75 3.675-2.1.5-.35 1.1-.475 1.25.375.15.85.625 2.5.7 2.65.075.15.075.25-.025.4z"/></svg>
+        <span>Chat With Us</span>
+    </a>
+
+    <header class="premium-top-nav">
+        <div class="container nav-inner-engine">
+            <div class="brand-signature">
+                <h1>Parklands Baptised Church</h1>
+                <span>Pap Onditi</span>
+            </div>
+            
+            <nav class="menu-routing-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="outreach.html">Our Outreach</a>
+                <a href="connect.html" class="active-link">Connect</a>
+ <a href="sermon.html">Sermon</a>
+                <a href="giving.html" class="give-accent-link">Give</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="editorial-page-title">
+        <div class="container">
+            <div class="page-title-dashboard">
+                <div class="title-narrative">
+                    <span class="context-badge">Get In Touch</span>
+                    <div class="title-editorial-container">
+                        <h2>Connect With <span>Our Family</span></h2>
+                    </div>
+                </div>
+
+                <div class="title-philosophy-accent">
+                    <span>We Are Ready</span>
+                    <h4>"Always ready to listen, pray, and grow with you"</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="inner-page-media-canvas">
+        <img src="https://images.unsplash.com/photo-1515162305285-0293e4767cc2?auto=format&fit=crop&q=80&w=1200" alt="Connect with Church Community Assembly Banner">
+    </div>
+
+    <section class="container connect-split-matrix">
+        <div class="connect-editorial-layout">
+            
+            <div class="connect-directory-panel">
+                
+                <div class="directory-card-box">
+                    <h3>Gathering Times</h3>
+                    <p><strong>Sunday Worship Service:</strong> 9:00 AM — 12:00 PM</p>
+                    <p><strong>Mid-Week Bible Study:</strong> Wednesdays at 5:00 PM</p>
+                    <p><strong>Friday Prayer Assembly:</strong> Fridays at 4:30 PM</p>
+                </div>
+
+                <div class="directory-card-box">
+                    <h3>Physical Location</h3>
+                    <p><strong>Sanctuary Site:</strong> Pap Onditi, Kisumu County, Kenya.</p>
+                    <p>We are centrally located and completely accessible to visitors coming from within Nyakach sub-county and surrounding local areas.</p>
+                </div>
+
+                <div class="directory-card-box">
+                    <h3>Direct Inquiries</h3>
+                    <p><strong>Inquiry Line:</strong> +254 700 000 000</p>
+                    <p><strong>Official Mail:</strong> info@parklandsonditi.org</p>
+                </div>
+
+            </div>
+
+            <div class="connect-interactive-form">
+                <h3>Send a Message</h3>
+                <p class="form-subtitle">Reach out for inquiries, prayer requests, or to register for an outreach ministry track.</p>
+                
+                <form action="#" method="POST" onsubmit="alert('Thank you for connecting! We will reach out to you shortly.'); event.preventDefault();">
+                    
+                    <div class="form-structural-group">
+                        <label for="userName">Full Name</label>
+                        <input type="text" id="userName" name="name" placeholder="E.g., John Doe" required>
+                    </div>
+
+                    <div class="form-structural-group">
+                        <label for="userEmail">Email Address</label>
+                        <input type="email" id="userEmail" name="email" placeholder="E.g., name@example.com" required>
+                    </div>
+
+                    <div class="form-structural-group">
+                        <label for="connectReason">Purpose of Contact</label>
+                        <select id="connectReason" name="reason" required>
+                            <option value="" disabled selected>Select an option...</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="prayer">Prayer Request</option>
+                            <option value="ministry">Join an Outreach Track</option>
+                            <option value="counseling">Pastoral Counseling</option>
+                        </select>
+                    </div>
+
+                    <div class="form-structural-group">
+                        <label for="userMessage">Your Message</label>
+                        <textarea id="userMessage" name="message" placeholder="Write your request, prayer point, or inquiry here..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-engine-trigger">Send Connection Note &rarr;</button>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="magazine-structural-footer">
+        <div class="container">
+            <div class="footer-columns-wrapper">
+                
+                <div class="footer-profile-panel">
+                    <h2>Parklands Baptised Church</h2>
+                    <p style="color: #cbd5e1; margin-top: 8px; font-weight: 500;">Pap Onditi</p>
+                    <p style="margin-top: 15px; font-size: 0.9rem; color: #94a3b8;">A community dedicated to demonstrating Christ's love through practical outreach, mentorship, and transformative community services.</p>
+                    
+                    <div class="social-media-matrix-box">
+                        <a href="https://facebook.com/your-church-handle" target="_blank" class="social-vector-pill" title="Follow our Facebook Page">
+                            <svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.8z"/></svg>
+                        </a>
+                        <a href="https://youtube.com/your-church-channel" target="_blank" class="social-vector-pill" title="Watch our YouTube Channel">
+                            <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </a>
+                        <a href="https://wa.me/254700000000" target="_blank" class="social-vector-pill" title="Chat with us on WhatsApp">
+                            <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.457L0 24zm6.59-4.846c1.6.95 3.488 1.451 5.42 1.453 5.432 0 9.85-4.416 9.853-9.848.002-2.63-1.023-5.101-2.884-6.963C17.158 1.936 14.68 .91 12.01.91c-5.436 0-9.853 4.418-9.855 9.852-.001 1.925.501 3.806 1.454 5.412L2.651 22.012l6.02-1.579zM17.483 14.4c-.3-.15-1.774-.875-2.05-.975-.274-.1-.474-.15-.674.15-.2.3-.775.975-.95 1.175-.175.2-.35.225-.65.075-.3-.15-1.265-.467-2.41-1.488-.89-.793-1.773-1.665-2.075-.175-.3-.019-.463.13-.612.135-.135.3-.35.45-.525.15-.175.2-.3.3-.5.1-.2.05-.375-.025-.525-.075-.15-.674-1.625-.925-2.225-.244-.589-.493-.51-.674-.519-.175-.008-.375-.01-.575-.01-.2 0-.525.075-.8 3.75 3.2 3.51 5.05 3.017 5.625 3.6 1.575-1.475 3.175-1.75 3.675-2.1.5-.35 1.1-.475 1.25.375.15.85.625 2.5.7 2.65.075.15.075.25-.025.4z"/></svg>
+                        </a>
+                        <a href="https://x.com/your-church-profile" target="_blank" class="social-vector-pill" title="Follow our X Account">
+                            <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="https://instagram.com/your-church-profile" target="_blank" class="social-vector-pill" title="Follow our Instagram">
+                            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                        </a>
+                        <a href="https://tiktok.com/@your-church-profile" target="_blank" class="social-vector-pill" title="Follow our TikTok">
+                            <svg viewBox="0 0 24 24"><path d="M12.525.02c1.31.01 2.61.03 3.91.05.08 1.54.41 2.94 1.41 4.12 1.01.89 2.27 1.34 3.62 1.43v3.91c-1.12-.04-2.2-.33-3.17-.9-.81-.48-1.48-1.14-1.99-1.93l-.03 7.55c0 1.48-.35 2.86-1.14 4.09-.94 1.34-2.25 2.23-3.83 2.58-1.15.24-2.31.21-3.45-.11-1.78-.51-3.14-1.61-4.04-3.23C3.12 16.32 3 14.97 3.32 13.6c.41-1.78 1.43-3.16 2.97-4.14 1.25-.76 2.63-1.1 4.09-1.01.03 1.39.02 2.77.02 4.16-1.12-.13-2.15.11-3 .83-.75.64-1.13 1.48-1.07 2.47.07.97.55 1.7 1.38 2.16.84.45 1.73.46 2.6.09.92-.39 1.48-1.13 1.63-2.11.05-.28.06-.57.06-.85L12.02 0l.505.02z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-navigation-column">
+                    <h4>Explore Directories</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="outreach.html">Our Outreach Programs</a></li>
+                        <li><a href="connect.html">Connect With Us</a></li>
+                        <li><a href="giving.html">Giving & Stewardship</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-navigation-column">
+                    <h4>Foundational Anchor</h4>
+                    <div class="footer-verse-panel">
+                        <h3>"God is love"</h3>
+                        <p style="font-size: 0.8rem; color: #64748b; text-transform: uppercase; letter-spacing: 1px; margin-top: 5px; font-weight: 700;">— 1 John 4:8</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-closure-bar">
+                <span>Faith // Compassion // Action</span>
+                <div>
+                    &copy; 2026 Parklands Baptised Church. All Rights Reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
